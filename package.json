@@ -1,0 +1,47 @@
+{
+  "name": "jianxia-esa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node src/index.js",
+    "test": "node test.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@turf/turf": "7.5.1",
+    "buffer": "6.0.3",
+    "cheerio": "1.1.2",
+    "docx": "9.19.0",
+    "esbuild": "0.28.2",
+    "exceljs": "4.4.0",
+    "jszip": "3.10.2",
+    "lucide": "1.95.0",
+    "mammoth": "1.13.1",
+    "pdf-lib": "1.17.1",
+    "process": "0.11.10",
+    "proj4": "2.23.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "@turf/turf": "7.5.1",
+    "buffer": "6.0.3",
+    "cheerio": "1.1.2",
+    "docx": "9.19.0",
+    "esbuild": "0.28.2",
+    "exceljs": "4.4.0",
+    "jszip": "3.10.2",
+    "lucide": "1.95.0",
+    "mammoth": "1.13.1",
+    "pdf-lib": "1.17.1",
+    "process": "0.11.10",
+    "proj4": "2.23.0"
+  },
+  "optionalDependencies": {
+    "sharp": "0.34.5"
+  }
+}
